@@ -13,6 +13,6 @@ Linux sunucularındaki `auth.log` kayıtlarını analiz ederek olası **SSH Brut
 Harici kütüphane gerektirmez (Standart Python 3 kütüphaneleri ile çalışır).
 
 ```bash
-git clone [https://github.com/durukanmeee/ssh-log-sentinel.git](https://github.com/durukanmetee/ssh-log-sentinel.git)
+git clone [https://github.com/durukanmetee/ssh-log-sentinel.git](https://github.com/durukanmetee/ssh-log-sentinel.git)
 cd ssh-log-sentinel
 python3 sentinel.py -f sample_auth.log -t 3 -o rapor.json
